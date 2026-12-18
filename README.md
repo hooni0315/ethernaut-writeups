@@ -8,6 +8,7 @@
 | # | 문제 | 핵심 개념 | 풀이 |
 |---|------|-----------|------|
 | 0 | Hello Ethernaut | 온체인 데이터는 전부 공개된다 | [보기](levels/00-hello-ethernaut.md) |
+| 1 | Fallback | receive() 안의 허술한 권한 변경 | [보기](levels/01-fallback.md) |
 
 ## 환경
 
