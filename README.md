@@ -1,25 +1,27 @@
 # Ethernaut Write-ups
 
-[OpenZeppelin Ethernaut](https://ethernaut.openzeppelin.com) 풀이 기록입니다.
-직접 푼 문제만 올리고, 정답보다 막혔던 과정과 배운 점을 남깁니다.
+My write-ups for [OpenZeppelin Ethernaut](https://ethernaut.openzeppelin.com).
+I only post levels I solved myself, and I focus on where I got stuck and what I learned, not just the answer.
 
-## 진행 현황
+Korean versions are in [`ko/`](ko/).
 
-| # | 문제 | 핵심 개념 | 풀이 |
-|---|------|-----------|------|
-| 0 | Hello Ethernaut | 온체인 데이터는 전부 공개된다 | [보기](levels/00-hello-ethernaut.md) |
-| 1 | Fallback | receive() 안의 허술한 권한 변경 | [보기](levels/01-fallback.md) |
+## Progress
 
-## 환경
+| # | Level | Key concept | Write-up |
+|---|-------|-------------|----------|
+| 0 | Hello Ethernaut | All on-chain data is public | [EN](levels/00-hello-ethernaut.md) · [KO](ko/00-hello-ethernaut.md) |
+| 1 | Fallback | Weak access control in `receive()` | [EN](levels/01-fallback.md) · [KO](ko/01-fallback.md) |
 
-- 네트워크: Ethereum Sepolia 테스트넷
-- 도구: MetaMask, 브라우저 개발자 콘솔, [Sepolia Etherscan](https://sepolia.etherscan.io)
+## Setup
 
-## 풀이 글 형식
+- Network: Ethereum Sepolia testnet
+- Tools: MetaMask, browser DevTools console, [Sepolia Etherscan](https://sepolia.etherscan.io)
 
-각 글은 같은 순서로 씁니다.
+## Format
 
-1. 목표: 문제가 요구하는 것
-2. 풀이 과정: 실제로 한 순서
-3. 삽질한 것: 막혔던 지점과 해결 방법
-4. 배운 것: 이 문제가 알려주는 보안 개념
+Each write-up follows the same structure:
+
+1. Goal: what the level asks for
+2. Solution: what I actually did, in order
+3. Where I got stuck: mistakes and how I fixed them
+4. Takeaways: the security concept behind the level
