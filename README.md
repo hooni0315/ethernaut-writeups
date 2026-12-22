@@ -12,6 +12,7 @@ Korean versions are in [`ko/`](ko/).
 | 0 | Hello Ethernaut | All on-chain data is public | [EN](levels/00-hello-ethernaut.md) · [KO](ko/00-hello-ethernaut.md) |
 | 1 | Fallback | Weak access control in `receive()` | [EN](levels/01-fallback.md) · [KO](ko/01-fallback.md) |
 | 2 | Fallout | Constructor name typo | [EN](levels/02-fallout.md) · [KO](ko/02-fallout.md) |
+| 3 | Coin Flip | Predictable on-chain randomness | [EN](levels/03-coin-flip.md) · [KO](ko/03-coin-flip.md) |
 
 ## Setup
 
